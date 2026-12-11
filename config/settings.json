@@ -1,0 +1,15 @@
+{
+  "build": "fvsk-99233d",
+  "stack": [
+    "ruby",
+    "lua",
+    "javascript"
+  ],
+  "flags": {
+    "core": false,
+    "utils": true,
+    "misc": true
+  },
+  "revision": 428,
+  "rev": "wrp8-83b5"
+}
